@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduFlow | Learn Anything</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Edu<span>Flow</span></div>
+        <div class="nav-links">
+            <button onclick="showSection('catalog')">Browse Courses</button>
+            <button onclick="showSection('dashboard')" class="dash-btn">My Dashboard</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="catalog-section" class="view">
+            <div class="header-flex">
+                <h2>Explore Courses</h2>
+                <input type="text" id="courseSearch" placeholder="Search topics...">
+            </div>
+            <div id="course-grid" class="course-grid"></div>
+        </section>
+
+        <section id="dashboard-section" class="view" style="display:none;">
+            <h2>Welcome back, Student!</h2>
+            <div class="stats-row">
+                <div class="stat-card">Courses Enrolled: <span id="enrolledCount">0</span></div>
+                <div class="stat-card">Average Score: <span id="avgScore">0%</span></div>
+            </div>
+            <div id="enrolled-list" class="enrolled-list">
+                </div>
+        </section>
+    </main>
+
+    <div id="quiz-modal" class="modal">
+        <div class="modal-content">
+            <div id="quiz-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
